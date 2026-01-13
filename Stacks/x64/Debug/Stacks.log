@@ -1,0 +1,4 @@
+﻿  Stacks.cpp
+C:\Users\chris\OneDrive\Desktop\practise codes\Pointers and reference\Stacks\Stack.h(35,1): warning C4715: 'Stack<char>::top': not all control paths return a value
+C:\Users\chris\OneDrive\Desktop\practise codes\Pointers and reference\Stacks\Stack.h(35,1): warning C4715: 'Stack<int>::top': not all control paths return a value
+  Stacks.vcxproj -> C:\Users\chris\OneDrive\Desktop\practise codes\Pointers and reference\x64\Debug\Stacks.exe
